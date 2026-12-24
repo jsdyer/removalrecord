@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-24T22:01:53+00:00",
+  "started_at": "2026-12-24T22:01:08+00:00",
+  "source_scope": "Canada Border Services Agency monthly reports and removal statistics are preserved as separate series.",
+  "programs": [
+    "refresh.py",
+    "rolling.py"
+  ],
+  "sha256": "201e5eb029ee0ac40f9339dc967905ab0a2af9a728a59997ed65a80bbf0a4610"
+}

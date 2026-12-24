@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html",
+      "sha256": "e7e7d9b01ef7679d6f158482ffb4ced4bca75c832c7c614bdf125e3f172e7318",
+      "bytes": 73642,
+      "retrieved_utc": "2026-12-24T20:40:30+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "rolling_stats-2a08989624f0ae30.csv",
+      "sha256": "2a08989624f0ae30ff30fe6bed1e4b7b409c43beac26e2c013d44ae6ddf13a25",
+      "rows": 198
+    }
+  ]
+}

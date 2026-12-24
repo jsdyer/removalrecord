@@ -1,40 +1,110 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <meta name="description" content="Compare two official Canadian immigration removal counts for the same month. Explore removal orders, regions and the reasons cases remain open.">
+  <title>Compare Canada’s immigration removal counts · Removal Record</title>
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
 </head>
-<body data-tool-id="{{TOOL_ID}}">
+<body data-tool-id="removalrecord">
   <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
+  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="#sources">Sources &amp; data ↓</a></header>
   <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+    <div class="intro">
+      <span class="kicker">Canada &nbsp; / &nbsp; Immigration</span>
+      <h1>Removal Record</h1>
+      <p>Two official reports can give different numbers for the same month. Compare how many immigration removal orders Canada enforced and see when each figure was recorded.</p>
+      <p class="commitments">No account · No tracking · Official sources</p>
+    </div>
+    <section aria-labelledby="question">
+      <div class="line">
+        <h2 id="question">One month, two counts</h2>
+        <label>Month in both sources<select id="period"></select></label>
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
+      <div id="result" role="status"></div>
+      <div class="split figures">
+        <article>
+          <span class="kicker">Report to Parliament</span>
+          <strong class="big" id="fixed"></strong>
+          <div class="track"><span class="fill" id="fixedBar"></span></div>
+          <p id="fixeddate"></p>
+          <a id="reporturl">Open the monthly report ↗</a>
+        </article>
+        <article>
+          <span class="kicker">Rolling statistics</span>
+          <strong class="big" id="rolling"></strong>
+          <div class="track"><span class="fill" id="rollingBar"></span></div>
+          <p id="rollingdate"></p>
+          <a href="https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html">Open CBSA table 1.2 ↗</a>
+        </article>
+      </div>
+      <p class="note" id="scale"></p>
+      <p>The Canada Border Services Agency (CBSA) says confirmations of departure can be entered late. The two publications alone cannot tell us what accounts for every difference.</p>
+      <div class="actions"><button id="share">Copy link to this view</button><span id="copied" role="status"></span><a href="#inventory">What is still open? ↓</a></div>
+      <noscript>Enable JavaScript to compare the data here or use the original tables below.</noscript>
+    </section>
+    <section aria-labelledby="months">
+      <span class="kicker">01 &nbsp; / &nbsp; Compare releases</span>
+      <h2 id="months">Does the gap always go the same way?</h2>
+      <p>The gap takes the rolling count and subtracts the parliamentary count. Choose a month to see both source dates and its inventory.</p>
+      <div class="scroller" id="overlap" tabindex="0" role="region" aria-label="Monthly published counts"></div>
+      <p class="note">A positive gap means the rolling count is higher. Each pair measures the same month. Adding the two numbers would count removals twice.</p>
+    </section>
+    <section id="inventory" aria-labelledby="open-title">
+      <span class="kicker">02 &nbsp; / &nbsp; Inventory</span>
+      <h2 id="open-title">Why can a case stay open?</h2>
+      <p id="stock" class="fact"></p>
+      <p>CBSA tracks people with removal orders in several categories. A court decision, missing travel paperwork or an unconfirmed departure can all affect the figures. Someone can move between categories.</p>
+      <div id="inventoryBars" class="bars"></div>
+      <details><summary>See the administrative and legal reasons</summary>
+        <p class="note">The rows below break down two categories above. They are already included in their totals.</p>
+        <div class="split">
+          <article><h3>Administrative obstacles</h3><div id="admin" class="bars"></div></article>
+          <article><h3>Legislative and regulatory stays</h3><div id="legal" class="bars"></div></article>
+        </div>
+      </details>
+      <p class="source"><a id="inventoryLink">Source report</a> A snapshot counts people on a date. Never add snapshots across months or assume that everyone can be removed immediately.</p>
+    </section>
+    <section id="orders" aria-labelledby="mix-heading">
+      <span class="kicker">03 &nbsp; / &nbsp; Enforced orders</span>
+      <h2 id="mix-heading">How many were deportation orders?</h2>
+      <p>Deportation is one of three types of removal order. Explore the breakdown for one period, or change the category to look at the same removals from a different angle.</p>
+      <div class="switches">
+        <label>Time unit<select id="span"><option value="month">Months</option><option value="year">Calendar years</option></select></label>
+        <label>Period<select id="chosen"></select></label>
+        <label>Group by<select id="dimension"><option value="order_type">Order type</option><option value="region">CBSA region</option><option value="escort">Escort status</option><option value="inadmissibility">Inadmissibility</option></select></label>
+      </div>
+      <div class="split">
+        <div><p class="fact" id="total" role="status"></p><p id="context"></p></div>
+        <div id="categories" class="bars"></div>
+      </div>
+      <p class="note">Each bar shows a share of enforced orders for this period. The categories describe orders recorded by CBSA and cannot be used to estimate the share of all immigrants removed.</p>
+      <div class="line">
+        <h3>Follow one category over time</h3>
+        <label>Show<select id="series"></select></label>
+      </div>
+      <p class="note" id="timeScale"></p>
+      <div id="history" class="scroller" role="region" aria-label="History of selected category" tabindex="0"></div>
+      <p class="source"><a href="https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html" id="breakdown">Rolling statistics</a><span id="through"></span></p>
+    </section>
+    <section id="sources" class="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Reading the two releases</h2>
+      <p>A removal can be recorded after CBSA verifies that someone has already left the country. The number enforced in a month is different from the number of orders issued, pending refugee claims or people physically escorted across the border.</p>
+      <p>Each comparison uses the latest saved value from each publication for that month. A new capture may update an earlier number. Only months available in both publications appear in the comparison. The separate history also includes calendar years and months available from CBSA’s rolling tables alone.</p>
+      <ul>
+        <li><a href="https://www.cbsa-asfc.gc.ca/pd-dp/reports-rapports/menu-eng.html">CBSA reports to Parliament</a> · enforcement totals and outstanding inventories</li>
+        <li><a href="https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html">CBSA immigration removal statistics</a> · tables 1, 2, 3 and 5</li>
+        <li><a href="https://github.com/jsdyer/removalrecord/tree/main/captures">All saved editions</a> · <a href="https://github.com/jsdyer/removalrecord">Code and methods</a></li>
+      </ul>
+      <h3>Latest extracts</h3>
+      <ul id="downloads"></ul>
+      <p class="note">Adapted from the Canada Border Services Agency. Independent analysis with no government endorsement. Your selections stay in this tab unless you share the link.</p>
     </section>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
   </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
+  <footer><span>By Jeffrey Dyer · <a href="https://coolcode.ca/">CoolCode.ca</a></span><a href="https://coolcode.ca/claimqueue/">Explore refugee claims → Claim Queue</a></footer>
 </body>
 </html>

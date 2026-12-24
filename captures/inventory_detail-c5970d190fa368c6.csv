@@ -1,0 +1,85 @@
+month,reported_as_of,group,reason,count
+2026-04,2026-05-01,ii,Travel document challenges,6872
+2026-04,2026-05-01,ii,Family member of a Convention Refugee,1312
+2026-04,2026-05-01,ii,Family member with a Stay,1065
+2026-04,2026-05-01,ii,Medical reasons,62
+2026-04,2026-05-01,ii,Other administrative impediments,1423
+2026-04,2026-05-01,iii,Pending pre-removal risk assessment,5262
+2026-04,2026-05-01,iii,Federal court ordered stay,5000
+2026-04,2026-05-01,iii,Administrative Deferral of Removal,11158
+2026-04,2026-05-01,iii,Temporary Suspension of Removal,3752
+2026-04,2026-05-01,iii,Outstanding criminal charges,942
+2026-04,2026-05-01,iii,Serving a sentence,554
+2026-04,2026-05-01,iii,Other stays,2620
+2026-05,2026-06-01,ii,Travel document challenges,6860
+2026-05,2026-06-01,ii,Family member of a Convention Refugee,1350
+2026-05,2026-06-01,ii,Family member with a Stay,1110
+2026-05,2026-06-01,ii,Medical reasons,63
+2026-05,2026-06-01,ii,Other administrative impediments,1413
+2026-05,2026-06-01,iii,Pending pre-removal risk assessment,5420
+2026-05,2026-06-01,iii,Federal court ordered stay,5343
+2026-05,2026-06-01,iii,Administrative Deferral of Removal,11257
+2026-05,2026-06-01,iii,Temporary Suspension of Removal,3807
+2026-05,2026-06-01,iii,Outstanding criminal charges,968
+2026-05,2026-06-01,iii,Serving a sentence,550
+2026-05,2026-06-01,iii,Other stays,2653
+2026-06,2026-07-01,ii,Travel document challenges,6964
+2026-06,2026-07-01,ii,Family member of a Convention Refugee,1374
+2026-06,2026-07-01,ii,Family member with a Stay,1240
+2026-06,2026-07-01,ii,Medical reasons,62
+2026-06,2026-07-01,ii,Other administrative impediments,1462
+2026-06,2026-07-01,iii,Pending pre-removal risk assessment,6566
+2026-06,2026-07-01,iii,Federal court ordered stay,5551
+2026-06,2026-07-01,iii,Administrative Deferral of Removal,12405
+2026-06,2026-07-01,iii,Temporary Suspension of Removal,4027
+2026-06,2026-07-01,iii,Outstanding criminal charges,977
+2026-06,2026-07-01,iii,Serving a sentence,555
+2026-06,2026-07-01,iii,Other stays,2538
+2026-07,2026-08-01,ii,Travel document challenges,6781
+2026-07,2026-08-01,ii,Family member of a Convention Refugee,1402
+2026-07,2026-08-01,ii,Family member with a Stay,1305
+2026-07,2026-08-01,ii,Medical reasons,61
+2026-07,2026-08-01,ii,Other administrative impediments,1576
+2026-07,2026-08-01,iii,Pending pre-removal risk assessment,9058
+2026-07,2026-08-01,iii,Federal court ordered stay,5713
+2026-07,2026-08-01,iii,Administrative Deferral of Removal,13220
+2026-07,2026-08-01,iii,Temporary Suspension of Removal,4151
+2026-07,2026-08-01,iii,Outstanding criminal charges,988
+2026-07,2026-08-01,iii,Serving a sentence,552
+2026-07,2026-08-01,iii,Other stays,2359
+2026-08,2026-09-01,ii,Travel document challenges,6801
+2026-08,2026-09-01,ii,Family member of a Convention Refugee,1379
+2026-08,2026-09-01,ii,Family member with a Stay,1369
+2026-08,2026-09-01,ii,Medical reasons,63
+2026-08,2026-09-01,ii,Other administrative impediments,1631
+2026-08,2026-09-01,iii,Pending pre-removal risk assessment,10922
+2026-08,2026-09-01,iii,Federal court ordered stay,5966
+2026-08,2026-09-01,iii,Administrative Deferral of Removal,14180
+2026-08,2026-09-01,iii,Temporary Suspension of Removal,4327
+2026-08,2026-09-01,iii,Outstanding criminal charges,1033
+2026-08,2026-09-01,iii,Serving a sentence,554
+2026-08,2026-09-01,iii,Other stays,2342
+2026-09,2026-10-01,ii,Travel document challenges,6898
+2026-09,2026-10-01,ii,Family member of a Convention Refugee,1337
+2026-09,2026-10-01,ii,Family member with a Stay,1392
+2026-09,2026-10-01,ii,Medical reasons,68
+2026-09,2026-10-01,ii,Other administrative impediments,1688
+2026-09,2026-10-01,iii,Pending pre-removal risk assessment,12485
+2026-09,2026-10-01,iii,Federal court ordered stay,6140
+2026-09,2026-10-01,iii,Administrative Deferral of Removal,15408
+2026-09,2026-10-01,iii,Temporary Suspension of Removal,4540
+2026-09,2026-10-01,iii,Outstanding criminal charges,1084
+2026-09,2026-10-01,iii,Serving a sentence,560
+2026-09,2026-10-01,iii,Other stays,2435
+2026-10,2026-11-01,ii,Travel document challenges,6916
+2026-10,2026-11-01,ii,Family member of a Convention Refugee,1066
+2026-10,2026-11-01,ii,Family member with a Stay,1480
+2026-10,2026-11-01,ii,Medical reasons,70
+2026-10,2026-11-01,ii,Other administrative impediments,1733
+2026-10,2026-11-01,iii,Pending pre-removal risk assessment,14500
+2026-10,2026-11-01,iii,Federal court ordered stay,6367
+2026-10,2026-11-01,iii,Administrative Deferral of Removal,16815
+2026-10,2026-11-01,iii,Temporary Suspension of Removal,4618
+2026-10,2026-11-01,iii,Outstanding criminal charges,1096
+2026-10,2026-11-01,iii,Serving a sentence,569
+2026-10,2026-11-01,iii,Other stays,2748

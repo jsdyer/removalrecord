@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "removalrecord",
+  "title": "Removal Record",
+  "description": "Compare immigration removals reported to Parliament with CBSA’s statistical tables. See how order types and reporting dates affect the answer.",
+  "category": "explorers",
+  "tags": [
+    "immigration",
+    "removal",
+    "orders",
+    "Canada",
+    "CBSA",
+    "deportation",
+    "enforcement"
+  ],
+  "icon": "arrow-left-right",
+  "url": "/removalrecord/",
+  "source": "https://github.com/jsdyer/removalrecord",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Canada Border Services Agency monthly reports and removal statistics are preserved as separate series.",
+    "cadence": "Weekly source checks"
   }
 }

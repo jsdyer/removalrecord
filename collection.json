@@ -1,0 +1,9 @@
+{
+  "programs": [
+    "refresh.py",
+    "rolling.py"
+  ],
+  "scope": "Canada Border Services Agency monthly reports and removal statistics are preserved as separate series.",
+  "selector": "period",
+  "source": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/09-eng.html"
+}
