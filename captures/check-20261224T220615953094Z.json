@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/pd-dp/reports-rapports/menu-eng.html",
+      "sha256": "d5ccd4c0e9b790369e373d12468c461b6f1a4b2adf2d68890e71338c31744932",
+      "bytes": 16620,
+      "retrieved_utc": "2026-12-24T22:06:13+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/04-eng.html",
+      "sha256": "818024825dac6e48f823fe19e31cce544cb9bf8b1508e612362aa7f193e11a80",
+      "bytes": 27149,
+      "retrieved_utc": "2026-12-24T22:06:13+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/05-eng.html",
+      "sha256": "c16f67241b5815e345517a5391f89ccc98e3f3f9fc6336343596d2cb98b58eb1",
+      "bytes": 27159,
+      "retrieved_utc": "2026-12-24T22:06:14+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/06-eng.html",
+      "sha256": "488771874415f285ad5fedf989aa7c6922ed60d38eeaed977eb7619011179011",
+      "bytes": 26647,
+      "retrieved_utc": "2026-12-24T22:06:14+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/07-eng.html",
+      "sha256": "528a404cf9175fed82b66a906a0f8f7c3df74910608c0e1bb570e982801ec6c1",
+      "bytes": 27108,
+      "retrieved_utc": "2026-12-24T22:06:14+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/08-eng.html",
+      "sha256": "b2b86c219e3cb81f7dee31853f532f19999fda65dee062ef2d647cf61fb7dc02",
+      "bytes": 26897,
+      "retrieved_utc": "2026-12-24T22:06:15+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/09-eng.html",
+      "sha256": "00ba8e1454dd07038a9581cf8e7bba22a2a11b28e8d4e5781a35f53230c7cec7",
+      "bytes": 27072,
+      "retrieved_utc": "2026-12-24T22:06:15+00:00"
+    },
+    {
+      "url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/mrrp-rmdp/2026/10-eng.html",
+      "sha256": "f58330bb3009fd9d2ae8981b215228a1c97bcc6328e03b98c9da21a287c891a1",
+      "bytes": 26845,
+      "retrieved_utc": "2026-12-24T22:06:15+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "removals-95a1ff5a21a00f82.csv",
+      "sha256": "95a1ff5a21a00f820c979e835f96c5bdec1a7006a1f912819d26e868c3fbd50c",
+      "rows": 7
+    },
+    {
+      "file": "inventory_detail-c5970d190fa368c6.csv",
+      "sha256": "c5970d190fa368c66dfa423d383b8eb786aab1c7b9179325e9a2725e1f40065d",
+      "rows": 84
+    }
+  ]
+}
